@@ -1,0 +1,22 @@
+{
+  "name": "@pa-policy/providers",
+  "version": "0.1.0",
+  "description": "Decisions API reviewer, shared HTML rendering and ingest evaluation.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24.9.0"
+  },
+  "exports": {
+    ".": "./src/decisions.ts",
+    "./html": "./src/html.ts"
+  },
+  "dependencies": {
+    "@pa-policy/core": "0.1.0",
+    "@joplin/turndown-plugin-gfm": "^1.0.67",
+    "turndown": "^7.2.4"
+  },
+  "devDependencies": {
+    "@types/turndown": "^5.0.6"
+  }
+}

@@ -1,0 +1,12 @@
+# Keep DSH's search tool and route page fetches through pa_read.
+- id: tool-web
+  name: '@deepseek-ai/dsh-tool-web'
+  config:
+    fetch: false
+    searchTimeoutMs: 60000
+- insert:
+    - id: pa-policy
+      name: './src/plugin.ts'
+      config:
+        level: !!js process.env.PA_POLICY_LEVEL ?? 'relaxed'
+        auditDir: !!js process.env.PA_POLICY_AUDIT_DIR
